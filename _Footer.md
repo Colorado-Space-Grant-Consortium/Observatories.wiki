@@ -1,0 +1,1 @@
+COSGC all information is public
