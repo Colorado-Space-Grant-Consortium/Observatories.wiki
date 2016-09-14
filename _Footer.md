@@ -1,1 +1,1 @@
-COSGC all information is public
+COSGC all information is public -COSGC logo-
